@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T18:17:38.339Z",
+  "savedAt": "2026-08-18T19:09:58.877Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "1f03ab71-a35b-4cbb-acde-e3973ac45dc4",
+      "title": "Mobile Pre-Ordering",
+      "description": "As a Student, I want to order food on my phone while walking to the cafeteria, so that I skip the long queue.\n\nAC: Menu displays item name, price, and \"Add to Order\" button.\nAC: Cart shows subtotal and estimated pick-up time.",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"We need to reduce the queue\". Doesn't specify how many that is considered \"reduce\" to satisfy the wants",
     "ambiguity2": "\"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special\". Doesn't say about how many students, what is the discount about or how much is going to be discounted, is it a one time or long term event",

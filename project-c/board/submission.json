@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T18:11:44.771Z",
+  "savedAt": "2026-08-18T18:17:38.339Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -22,8 +22,8 @@
     "ambiguity1": "\"We need to reduce the queue\". Doesn't specify how many that is considered \"reduce\" to satisfy the wants",
     "ambiguity2": "\"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special\". Doesn't say about how many students, what is the discount about or how much is going to be discounted, is it a one time or long term event",
     "conflictSolution": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing if the internet cuts out. It should sync up once the connection is back\" and \"Students order on their phone while walking to class. Kitchen screen shows orders as they come in\". These 2 conflict with each other because if the kitchen display is offline for 10 minutes, it will not show orders during that time, which means it is against the idea of reducing the queue of Cafeteria Manager",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing if the internet cuts out\". The kitchen display application must handle network disconnections. It must maintain full operational stability for a minimum of 10 minutes in an offline state and automatically resume sync without requiring a manual restart",
+    "nfr2": "\"I need to be able to mark an item as Sold Out instantly\". The system must ensure eventual consistency across all clients. Inventory updates made on any device must be propagated to all other devices to prevent overselling",
+    "nfr3": "\"If I check No Peanuts, I do not even want to see the peanut butter cookie on the screen. It gives me anxiety\".  The system must provide a dynamic, persistent dietary filtering mechanism."
   }
 }

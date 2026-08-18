@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T19:09:58.877Z",
+  "savedAt": "2026-08-18T19:13:52.788Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -22,6 +22,26 @@
       "id": "1f03ab71-a35b-4cbb-acde-e3973ac45dc4",
       "title": "Mobile Pre-Ordering",
       "description": "As a Student, I want to order food on my phone while walking to the cafeteria, so that I skip the long queue.\n\nAC: Menu displays item name, price, and \"Add to Order\" button.\nAC: Cart shows subtotal and estimated pick-up time.",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "44ae71e2-ecd2-4434-ae91-27dc67fe9491",
+      "title": "Strict Allergy Filtering",
+      "description": "As a Student with allergy, I want to hide all allergy items from the menu, so that I avoid unsafe food.\n\nAC: Profile setting allows toggling filter, any item tagged with the allergy food is completely hidden from menu and search.",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "7e156388-7963-46b4-a90d-7cf29088c6e1",
+      "title": "Daily Special Push Notification",
+      "description": "As a Student, I want to receive a push notification at 11:30 AM with a discount on the daily special, so that I know about the deal before lunch.\n\nAC: Notification auto-sends weekdays at 11:30 AM.",
       "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
       "status": "todo",
       "type": "User Story",

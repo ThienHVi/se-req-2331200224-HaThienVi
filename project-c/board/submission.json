@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-08-18T18:04:56.342Z",
+  "groups": [
+    {
+      "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "e50924fb-56ef-40c7-a6cd-f842f8e6db12",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "\"We need to reduce the queue\". Doesn't specify how many that is considered \"reduce\" to satisfy the wants",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}

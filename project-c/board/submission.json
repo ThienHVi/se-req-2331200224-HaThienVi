@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T19:13:52.788Z",
+  "savedAt": "2026-08-18T19:14:43.117Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -42,6 +42,16 @@
       "id": "7e156388-7963-46b4-a90d-7cf29088c6e1",
       "title": "Daily Special Push Notification",
       "description": "As a Student, I want to receive a push notification at 11:30 AM with a discount on the daily special, so that I know about the deal before lunch.\n\nAC: Notification auto-sends weekdays at 11:30 AM.",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "982a79b2-08a0-4ea5-ba3f-3cd758969044",
+      "title": "Instant Sold Out Toggle",
+      "description": "As a Chef, I want to toggle menu items as \"Sold Out\" instantly, so that students cannot order items we have run out of.\n\nAC: When toggled to Sold Out, the item vanishes from the student app within 2 seconds",
       "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
       "status": "todo",
       "type": "User Story",

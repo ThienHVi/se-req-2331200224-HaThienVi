@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T19:01:42.404Z",
+  "savedAt": "2026-08-18T19:03:27.289Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -42,6 +42,16 @@
       "id": "222fee64-e936-4a8e-8921-bbef04e1b04a",
       "title": "Flexible Listing with Fixed Price or Auction",
       "description": "As a Student, I want to choose between a fixed price or an auction format when listing an item, so that I can sell items quickly at a set price or maximize profit through competitive bidding\n\nPass/Fail: On the \"Create Listing\" form, a toggle/radio button lets me select \"Fixed Price\" or \"Auction\".",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ff2e10c2-0147-402f-9d56-8b3cab154a2e",
+      "title": "Mandatory Safe Exchange Zone Selection Before Chatting",
+      "description": "As a student, i want to be forced to select a pre-approved Safe Exchange Zone before I can exchange messages about a specific listing, so that I complete all meetups in a safe location\n\nAC: For each listing, the seller must choose a Safe Exchange Zone from a dropdown list before the listing becomes visible to buyers\nAC: If the seller changes the zone later (editing the listing), both buyer and seller must re-confirm the new zone before chatting resumes.",
       "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
       "status": "todo",
       "type": "User Story",

@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T19:14:43.117Z",
+  "savedAt": "2026-08-18T19:15:28.139Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -52,6 +52,16 @@
       "id": "982a79b2-08a0-4ea5-ba3f-3cd758969044",
       "title": "Instant Sold Out Toggle",
       "description": "As a Chef, I want to toggle menu items as \"Sold Out\" instantly, so that students cannot order items we have run out of.\n\nAC: When toggled to Sold Out, the item vanishes from the student app within 2 seconds",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "cee8de7e-e5a9-4439-b0d9-309a3275eb2b",
+      "title": "Offline Kitchen Display",
+      "description": "As a Cafeteria Manager, I want a kitchen display that works offline for 10 minutes and syncs later, so that orders are never missed during Wi-Fi outages.\n\nAC:  Display shows incoming orders with Order ID, items, and timestamps in real-time\nAC:  Offline mode caches orders locally for ≥10 min without crashing; auto-syncs when internet returns.",
       "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
       "status": "todo",
       "type": "User Story",

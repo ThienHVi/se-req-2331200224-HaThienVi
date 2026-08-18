@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T19:03:27.289Z",
+  "savedAt": "2026-08-18T19:04:46.782Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -52,6 +52,16 @@
       "id": "ff2e10c2-0147-402f-9d56-8b3cab154a2e",
       "title": "Mandatory Safe Exchange Zone Selection Before Chatting",
       "description": "As a student, i want to be forced to select a pre-approved Safe Exchange Zone before I can exchange messages about a specific listing, so that I complete all meetups in a safe location\n\nAC: For each listing, the seller must choose a Safe Exchange Zone from a dropdown list before the listing becomes visible to buyers\nAC: If the seller changes the zone later (editing the listing), both buyer and seller must re-confirm the new zone before chatting resumes.",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b49d1056-0351-43e2-9d02-dd5ed007aa28",
+      "title": "Administrator/Staff – Manage Safe Exchange Zones",
+      "description": "As a Campus Police / Administrator, I want to add, edit, or remove Safe Exchange Zones in the system via an admin panel, so that I can keep the list up-to-date\n\nAC:  I can log in to the admin dashboard with elevated privileges.\nAC: I can Edit an existing zone's name/description.",
       "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
       "status": "todo",
       "type": "User Story",

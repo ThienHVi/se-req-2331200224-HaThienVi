@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T17:29:03.164Z",
+  "savedAt": "2026-08-18T17:29:43.559Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "\"I want to be able to auction items, not just set a fixed price\". This is more of a personal gain, it doesn't explain how to do the auction and how to set up a place for people to buy the items",
     "ambiguity2": "\"Students have to pay each other via Venmo or cash. But the Student Union President said they want to take a 2% transaction fee to fund club activities\". If students are going to pay each other by cash, how are they going to pay the Student Union President?",
-    "conflictSolution": "",
+    "conflictSolution": "\"The app should force users to select a safe zone before they can chat\". If the users cannot chat, how are they going to agree to exchange in the first place. \nSolution: let users chat first, but also add some warning about safety and give out safe locations while users are chatting",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""

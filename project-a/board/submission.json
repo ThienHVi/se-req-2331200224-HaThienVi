@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T16:29:34.867Z",
+  "savedAt": "2026-08-18T16:39:23.887Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "\"The course catalog is ugly\". This is more on the topic that depends on personal taste, there is no way to measure whenever it will become 'beautiful' or not \"ugly\".",
     "ambiguity2": "\"The system needs to stop them from even asking\". This is vague because it doesn't tell what to do if the system stop asking, like it will do nothing? or just warn users with a text?",
-    "conflictSolution": "",
+    "conflictSolution": "The Head of Advising wants students to be able to plan 4 years ahead, but the Registrar wants the system to link to the live database and strictly prevent students from adding a full class to their roadmap.\nSolution: let students have 2 separate table, 1 for planning and 1 for registration. The planning is just purely for the 4 years planning, meanwhile the registration can help students to add the fitting classes to their schedule",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""

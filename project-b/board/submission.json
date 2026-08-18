@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T17:38:43.110Z",
+  "savedAt": "2026-08-18T18:54:38.846Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -17,13 +17,24 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "d464a04e-1ab7-40c6-be5e-5bb834c7ac21",
+      "title": "Exclusive .edu Account Registration",
+      "description": "As a student, I want to create an account using only my university-issued .edu email address, so that I can access the marketplace exclusively with other verified students/faculty and keep random city residents out.\n\nPass: On the sign-up page, the email field accepts only addresses ending with .edu.\nFail: If I enter a non-.edu email (e.g., @gmail.com), the system displays a red error: \"Only .edu email addresses are allowed.\" and blocks submission.",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
-    "ambiguity1": "\"I want to be able to auction items, not just set a fixed price\". This is more of a personal gain, it doesn't explain how to do the auction and how to set up a place for people to buy the items",
-    "ambiguity2": "\"Students have to pay each other via Venmo or cash. But the Student Union President said they want to take a 2% transaction fee to fund club activities\". If students are going to pay each other by cash, how are they going to pay the Student Union President?",
-    "conflictSolution": "\"The app should force users to select a safe zone before they can chat\". If the users cannot chat, how are they going to agree to exchange in the first place. \nSolution: let users chat first, but also add some warning about safety and give out safe locations while users are chatting",
-    "nfr1": "\"Only people with a valid .edu email address can create an account. We do not want random people from the city coming on campus to buy cheap couches\". The system must implement email domain verification that strictly validates .edu email addresses during registration. The validation process must be reliable and reject non-educational domains with a clear error message",
-    "nfr2": "\"Can I just scan the barcode with my phone camera?\". The barcode scanning will significantly decrease the time needed to sell a book",
-    "nfr3": " \"The university cannot handle any money. We are not a bank. The app cannot process payments\".  The system architecture must contain zero payment processing modules. The application must redirect or clearly instruct users to use external peer-to-peer platforms for all financial settlements."
+    "ambiguity1": "\"We need to reduce the queue\". Doesn't specify how many that is considered \"reduce\" to satisfy the wants",
+    "ambiguity2": "\"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special\". Doesn't say about how many students, what is the discount about or how much is going to be discounted, is it a one time or long term event",
+    "conflictSolution": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing if the internet cuts out. It should sync up once the connection is back\" and \"Students order on their phone while walking to class. Kitchen screen shows orders as they come in\". These 2 conflict with each other because if the kitchen display is offline for 10 minutes, it will not show orders during that time, which means it is against the idea of reducing the queue of Cafeteria Manager",
+    "nfr1": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing if the internet cuts out\". The kitchen display application must handle network disconnections. It must maintain full operational stability for a minimum of 10 minutes in an offline state and automatically resume sync without requiring a manual restart",
+    "nfr2": "\"I need to be able to mark an item as Sold Out instantly\". The system must ensure eventual consistency across all clients. Inventory updates made on any device must be propagated to all other devices to prevent overselling",
+    "nfr3": "\"If I check No Peanuts, I do not even want to see the peanut butter cookie on the screen. It gives me anxiety\".  The system must provide a dynamic, persistent dietary filtering mechanism."
   }
 }

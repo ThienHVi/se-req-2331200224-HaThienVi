@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T16:44:58.964Z",
+  "savedAt": "2026-08-18T18:45:54.845Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -17,13 +17,24 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "d464a04e-1ab7-40c6-be5e-5bb834c7ac21",
+      "title": "Smart Prerequisite Validation",
+      "description": "As a Student, I want to receive an automatic error message when I try to add a course I am not eligible for, so that I avoid making mistakes and do not need to email my advisor to ask if I qualify.\n\nPass: If all prerequisites are satisfied, the course is added to the roadmap successfully without any error.\nFail: If a prerequisite is missing, the \"add\" button is disabled and a red error message displays: \"Prerequisite Not Met\"",
+      "groupId": "79b3091a-f8fc-41f2-b351-8fa22565cc0d",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
-    "ambiguity1": "\"The course catalog is ugly\". This is more on the topic that depends on personal taste, there is no way to measure whenever it will become 'beautiful' or not \"ugly\".",
-    "ambiguity2": "\"The system needs to stop them from even asking\". This is vague because it doesn't tell what to do if the system stop asking, like it will do nothing? or just warn users with a text?",
-    "conflictSolution": "The Head of Advising wants students to be able to plan 4 years ahead, but the Registrar wants the system to link to the live database and strictly prevent students from adding a full class to their roadmap.\nSolution: let students have 2 separate table, 1 for planning and 1 for registration. The planning is just purely for the 4 years planning, meanwhile the registration can help students to add the fitting classes to their schedule",
-    "nfr1": "\"Under no circumstances should a student be able to see another student's schedule\". The system must ensure that a student can only view, modify, or interact with their own academic schedule",
-    "nfr2": "\"The system needs to link to the live database\". If the system uses stale data, students will attempt to register for full classes, causing frustration and errors during registration",
-    "nfr3": "\"Drag and drop classes into a calendar\" and \"warn me if I am choosing a class that starts at 8:00 AM\". The system must provide an user friendly, drag-and-drop interface that actively assists users to prevent scheduling conflicts or undesirable choices "
+    "ambiguity1": "\"We need to reduce the queue\". Doesn't specify how many that is considered \"reduce\" to satisfy the wants",
+    "ambiguity2": "\"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special\". Doesn't say about how many students, what is the discount about or how much is going to be discounted, is it a one time or long term event",
+    "conflictSolution": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing if the internet cuts out. It should sync up once the connection is back\" and \"Students order on their phone while walking to class. Kitchen screen shows orders as they come in\". These 2 conflict with each other because if the kitchen display is offline for 10 minutes, it will not show orders during that time, which means it is against the idea of reducing the queue of Cafeteria Manager",
+    "nfr1": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing if the internet cuts out\". The kitchen display application must handle network disconnections. It must maintain full operational stability for a minimum of 10 minutes in an offline state and automatically resume sync without requiring a manual restart",
+    "nfr2": "\"I need to be able to mark an item as Sold Out instantly\". The system must ensure eventual consistency across all clients. Inventory updates made on any device must be propagated to all other devices to prevent overselling",
+    "nfr3": "\"If I check No Peanuts, I do not even want to see the peanut butter cookie on the screen. It gives me anxiety\".  The system must provide a dynamic, persistent dietary filtering mechanism."
   }
 }

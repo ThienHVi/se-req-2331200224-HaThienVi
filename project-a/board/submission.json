@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-17T18:59:19.510Z",
+  "savedAt": "2026-08-18T16:29:34.867Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"The course catalog is ugly\". This is more on the topic that depends on personal taste, there is no way to measure whenever it will become 'beautiful' or not \"ugly\".",
-    "ambiguity2": "",
+    "ambiguity2": "\"The system needs to stop them from even asking\". This is vague because it doesn't tell what to do if the system stop asking, like it will do nothing? or just warn users with a text?",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",

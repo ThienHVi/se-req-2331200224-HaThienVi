@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-18T18:04:56.342Z",
+  "savedAt": "2026-08-18T18:05:43.779Z",
   "groups": [
     {
       "id": "a844d05f-58c1-49c5-b974-589e2bbe9762",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"We need to reduce the queue\". Doesn't specify how many that is considered \"reduce\" to satisfy the wants",
-    "ambiguity2": "",
+    "ambiguity2": "\"We want to send push notifications to students at 11:30 AM offering them a discount on the daily special\". Doesn't say about how many students, what is the discount about or how much is going to be discounted, is it a one time or long term event",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
